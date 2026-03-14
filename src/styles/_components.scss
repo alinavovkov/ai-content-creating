@@ -1,0 +1,61 @@
+.appShell {
+  background: var(--appBackground);
+  color: var(--appText);
+  min-height: 100vh;
+}
+
+.surface {
+  background: var(--appSurface);
+}
+
+.surfaceElevated {
+  background: var(--appSurfaceElevated);
+}
+
+.borderDefault {
+  border-color: var(--appBorder);
+}
+
+.textMuted {
+  color: var(--appTextMuted);
+}
+
+.btnPrimary {
+  background: var(--appAccent);
+  color: #050505;
+}
+
+.btnPrimary:hover {
+  filter: brightness(1.06);
+}
+
+.btnSecondary {
+  background: var(--appSurface);
+  color: var(--appText);
+  border: 1px solid var(--appBorder);
+}
+
+.btnSecondary:hover {
+  background: var(--appSurfaceElevated);
+}
+
+.inputLight {
+  background: var(--appSurfaceElevated);
+  color: var(--appText);
+  border: 1px solid var(--appBorder);
+}
+
+.inputDark {
+  background: var(--appSurface);
+  color: var(--appText);
+  border: 1px solid var(--appBorder);
+}
+
+.focusRing:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px var(--appAccent);
+}
+
+.modalOverlay {
+  background: var(--appOverlay);
+}

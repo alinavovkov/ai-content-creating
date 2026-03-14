@@ -1,0 +1,21 @@
+:root {
+  /* Dark theme */
+  --appBackground: #050505; /* near-black */
+  --appSurface: #0f0f10; /* dark grey */
+  --appSurfaceElevated: #16171a; /* elevated surface */
+
+  /* Text */
+  --appText: #f9fafb; /* off-white */
+  --appTextMuted: #9ca3af; /* steel grey */
+
+  /* Borders / icons */
+  --appBorder: #2a2b2f;
+
+  /* Accent */
+  --appAccent: #b0daf1;
+  --appAccentSoft: rgba(176, 218, 241, 0.14);
+
+  /* Status */
+  --appError: #ef4444;
+  --appOverlay: rgba(0, 0, 0, 0.55);
+}
